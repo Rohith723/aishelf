@@ -14,6 +14,7 @@ export class ToolsService {
     { id: 7, name: 'Writesonic', description: 'AI writer for blogs, ads, and product descriptions.', category: 'Writing', tags: ['blog', 'ads', 'writing'], url: 'https://writesonic.com', pricing: 'Freemium', icon: '🖊️' },
     { id: 8, name: 'Grammarly', description: 'AI writing assistant that checks grammar, tone, clarity and style in real time.', category: 'Writing', tags: ['grammar', 'writing', 'editing'], url: 'https://grammarly.com', pricing: 'Freemium', icon: '✅' },
     { id: 9, name: 'DeepL', description: "The world's most accurate AI-powered translator supporting 30+ languages.", category: 'Writing', tags: ['translation', 'language', 'writing'], url: 'https://deepl.com', pricing: 'Freemium', icon: '🌍' },
+    { id: 64, name: 'Sofia', description: 'Draft social captions from photos and schedule posts in WhatsApp.', category: 'Writing', tags: ['captions', 'social-media', 'scheduling'], url: 'https://www.sofia-post.com/en', pricing: 'Freemium', icon: '📱' },
     // Image
     { id: 10, name: 'Midjourney', description: 'Create stunning AI art and images from text prompts.', category: 'Image', tags: ['art', 'design', 'image'], url: 'https://midjourney.com', pricing: 'Paid', icon: '🎨', featured: true },
     { id: 11, name: 'DALL-E 3', description: "OpenAI's image generator integrated with ChatGPT.", category: 'Image', tags: ['image', 'art', 'openai'], url: 'https://openai.com/dall-e-3', pricing: 'Freemium', icon: '🖼️' },
