@@ -32,6 +32,7 @@ export class ToolsService {
     { id: 23, name: 'Veo', description: "Google's advanced text-to-video model for cinematic AI video generation.", category: 'Video', tags: ['google', 'text-to-video', 'cinematic'], url: 'https://deepmind.google/technologies/veo', pricing: 'Freemium', icon: '🎞️', new: true },
     { id: 24, name: 'Kling AI', description: 'High-quality AI video generation with realistic motion and long clips.', category: 'Video', tags: ['video', 'realistic', 'generation'], url: 'https://klingai.com', pricing: 'Freemium', icon: '🎯', new: true },
     { id: 25, name: 'Descript', description: 'Edit video and podcast audio by editing the transcript like a document.', category: 'Video', tags: ['podcast', 'editing', 'transcript'], url: 'https://descript.com', pricing: 'Freemium', icon: '📹' },
+    { id: 64, name: 'LobbyClip', description: 'Turn two photos of friends, couples or pets into short AI duo videos.', category: 'Video', tags: ['image-to-video', 'duo', 'short-video'], url: 'https://www.lobbyclip.com/', pricing: 'Paid', icon: '🎬' },
     // Coding
     { id: 26, name: 'GitHub Copilot', description: 'AI pair programmer that suggests code inside your editor.', category: 'Coding', tags: ['coding', 'github', 'autocomplete'], url: 'https://github.com/features/copilot', pricing: 'Paid', icon: '💻', featured: true },
     { id: 27, name: 'Cursor', description: 'AI-first code editor built on VS Code with chat built in.', category: 'Coding', tags: ['editor', 'coding', 'chat'], url: 'https://cursor.sh', pricing: 'Freemium', icon: '⌨️', new: true },
